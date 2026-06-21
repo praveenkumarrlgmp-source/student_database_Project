@@ -1,0 +1,301 @@
+﻿Student_ID,Name,Age,Gender,Department,CGPA,Attendance,Project_Score,Internship,Placement_Status
+S001,Student1,21,Male,CSE,7.5,81,71,Yes,Placed
+S002,Student2,22,Female,IT,7.6,82,72,Yes,Placed
+S003,Student3,20,Male,ECE,7.7,83,73,No,Placed
+S004,Student4,21,Female,EEE,7.8,84,74,Yes,Not Placed
+S005,Student5,22,Male,MECH,7.9,85,75,Yes,Placed
+S006,Student6,20,Female,CIVIL,8,86,76,No,Placed
+S007,Student7,21,Male,CSE,8.1,87,77,Yes,Placed
+S008,Student8,22,Female,IT,8.2,88,78,Yes,Not Placed
+S009,Student9,20,Male,ECE,8.3,89,79,No,Placed
+S010,Student10,21,Female,EEE,8.4,90,80,Yes,Placed
+S011,Student11,22,Male,MECH,8.5,91,81,Yes,Placed
+S012,Student12,20,Female,CIVIL,8.6,92,82,No,Not Placed
+S013,Student13,21,Male,CSE,8.7,93,83,Yes,Placed
+S014,Student14,22,Female,IT,8.8,94,84,Yes,Placed
+S015,Student15,20,Male,ECE,8.9,95,85,No,Placed
+S016,Student16,21,Female,EEE,7.4,96,86,Yes,Not Placed
+S017,Student17,22,Male,MECH,7.5,80,87,Yes,Placed
+S018,Student18,20,Female,CIVIL,7.6,81,88,No,Placed
+S019,Student19,21,Male,CSE,7.7,82,89,Yes,Placed
+S020,Student20,22,Female,IT,7.8,83,90,Yes,Not Placed
+S021,Student21,20,Male,ECE,7.9,84,91,No,Placed
+S022,Student22,21,Female,EEE,8,85,92,Yes,Placed
+S023,Student23,22,Male,MECH,8.1,86,93,Yes,Placed
+S024,Student24,20,Female,CIVIL,8.2,87,94,No,Not Placed
+S025,Student25,21,Male,CSE,8.3,88,95,Yes,Placed
+S026,Student26,22,Female,IT,8.4,89,70,Yes,Placed
+S027,Student27,20,Male,ECE,8.5,90,71,No,Placed
+S028,Student28,21,Female,EEE,8.6,91,72,Yes,Not Placed
+S029,Student29,22,Male,MECH,8.7,92,73,Yes,Placed
+S030,Student30,20,Female,CIVIL,8.8,93,74,No,Placed
+S031,Student31,21,Male,CSE,8.9,94,75,Yes,Placed
+S032,Student32,22,Female,IT,7.4,95,76,Yes,Not Placed
+S033,Student33,20,Male,ECE,7.5,96,77,No,Placed
+S034,Student34,21,Female,EEE,7.6,80,78,Yes,Placed
+S035,Student35,22,Male,MECH,7.7,81,79,Yes,Placed
+S036,Student36,20,Female,CIVIL,7.8,82,80,No,Not Placed
+S037,Student37,21,Male,CSE,7.9,83,81,Yes,Placed
+S038,Student38,22,Female,IT,8,84,82,Yes,Placed
+S039,Student39,20,Male,ECE,8.1,85,83,No,Placed
+S040,Student40,21,Female,EEE,8.2,86,84,Yes,Not Placed
+S041,Student41,22,Male,MECH,8.3,87,85,Yes,Placed
+S042,Student42,20,Female,CIVIL,8.4,88,86,No,Placed
+S043,Student43,21,Male,CSE,8.5,89,87,Yes,Placed
+S044,Student44,22,Female,IT,8.6,90,88,Yes,Not Placed
+S045,Student45,20,Male,ECE,8.7,91,89,No,Placed
+S046,Student46,21,Female,EEE,8.8,92,90,Yes,Placed
+S047,Student47,22,Male,MECH,8.9,93,91,Yes,Placed
+S048,Student48,20,Female,CIVIL,7.4,94,92,No,Not Placed
+S049,Student49,21,Male,CSE,7.5,95,93,Yes,Placed
+S050,Student50,22,Female,IT,7.6,96,94,Yes,Placed
+S051,Student51,20,Male,ECE,7.7,80,95,No,Placed
+S052,Student52,21,Female,EEE,7.8,81,70,Yes,Not Placed
+S053,Student53,22,Male,MECH,7.9,82,71,Yes,Placed
+S054,Student54,20,Female,CIVIL,8,83,72,No,Placed
+S055,Student55,21,Male,CSE,8.1,84,73,Yes,Placed
+S056,Student56,22,Female,IT,8.2,85,74,Yes,Not Placed
+S057,Student57,20,Male,ECE,8.3,86,75,No,Placed
+S058,Student58,21,Female,EEE,8.4,87,76,Yes,Placed
+S059,Student59,22,Male,MECH,8.5,88,77,Yes,Placed
+S060,Student60,20,Female,CIVIL,8.6,89,78,No,Not Placed
+S061,Student61,21,Male,CSE,8.7,90,79,Yes,Placed
+S062,Student62,22,Female,IT,8.8,91,80,Yes,Placed
+S063,Student63,20,Male,ECE,8.9,92,81,No,Placed
+S064,Student64,21,Female,EEE,7.4,93,82,Yes,Not Placed
+S065,Student65,22,Male,MECH,7.5,94,83,Yes,Placed
+S066,Student66,20,Female,CIVIL,7.6,95,84,No,Placed
+S067,Student67,21,Male,CSE,7.7,96,85,Yes,Placed
+S068,Student68,22,Female,IT,7.8,80,86,Yes,Not Placed
+S069,Student69,20,Male,ECE,7.9,81,87,No,Placed
+S070,Student70,21,Female,EEE,8,82,88,Yes,Placed
+S071,Student71,22,Male,MECH,8.1,83,89,Yes,Placed
+S072,Student72,20,Female,CIVIL,8.2,84,90,No,Not Placed
+S073,Student73,21,Male,CSE,8.3,85,91,Yes,Placed
+S074,Student74,22,Female,IT,8.4,86,92,Yes,Placed
+S075,Student75,20,Male,ECE,8.5,87,93,No,Placed
+S076,Student76,21,Female,EEE,8.6,88,94,Yes,Not Placed
+S077,Student77,22,Male,MECH,8.7,89,95,Yes,Placed
+S078,Student78,20,Female,CIVIL,8.8,90,70,No,Placed
+S079,Student79,21,Male,CSE,8.9,91,71,Yes,Placed
+S080,Student80,22,Female,IT,7.4,92,72,Yes,Not Placed
+S081,Student81,20,Male,ECE,7.5,93,73,No,Placed
+S082,Student82,21,Female,EEE,7.6,94,74,Yes,Placed
+S083,Student83,22,Male,MECH,7.7,95,75,Yes,Placed
+S084,Student84,20,Female,CIVIL,7.8,96,76,No,Not Placed
+S085,Student85,21,Male,CSE,7.9,80,77,Yes,Placed
+S086,Student86,22,Female,IT,8,81,78,Yes,Placed
+S087,Student87,20,Male,ECE,8.1,82,79,No,Placed
+S088,Student88,21,Female,EEE,8.2,83,80,Yes,Not Placed
+S089,Student89,22,Male,MECH,8.3,84,81,Yes,Placed
+S090,Student90,20,Female,CIVIL,8.4,85,82,No,Placed
+S091,Student91,21,Male,CSE,8.5,86,83,Yes,Placed
+S092,Student92,22,Female,IT,8.6,87,84,Yes,Not Placed
+S093,Student93,20,Male,ECE,8.7,88,85,No,Placed
+S094,Student94,21,Female,EEE,8.8,89,86,Yes,Placed
+S095,Student95,22,Male,MECH,8.9,90,87,Yes,Placed
+S096,Student96,20,Female,CIVIL,7.4,91,88,No,Not Placed
+S097,Student97,21,Male,CSE,7.5,92,89,Yes,Placed
+S098,Student98,22,Female,IT,7.6,93,90,Yes,Placed
+S099,Student99,20,Male,ECE,7.7,94,91,No,Placed
+S100,Student100,21,Female,EEE,7.8,95,92,Yes,Not Placed
+S101,Student101,22,Male,MECH,7.9,96,93,Yes,Placed
+S102,Student102,20,Female,CIVIL,8,80,94,No,Placed
+S103,Student103,21,Male,CSE,8.1,81,95,Yes,Placed
+S104,Student104,22,Female,IT,8.2,82,70,Yes,Not Placed
+S105,Student105,20,Male,ECE,8.3,83,71,No,Placed
+S106,Student106,21,Female,EEE,8.4,84,72,Yes,Placed
+S107,Student107,22,Male,MECH,8.5,85,73,Yes,Placed
+S108,Student108,20,Female,CIVIL,8.6,86,74,No,Not Placed
+S109,Student109,21,Male,CSE,8.7,87,75,Yes,Placed
+S110,Student110,22,Female,IT,8.8,88,76,Yes,Placed
+S111,Student111,20,Male,ECE,8.9,89,77,No,Placed
+S112,Student112,21,Female,EEE,7.4,90,78,Yes,Not Placed
+S113,Student113,22,Male,MECH,7.5,91,79,Yes,Placed
+S114,Student114,20,Female,CIVIL,7.6,92,80,No,Placed
+S115,Student115,21,Male,CSE,7.7,93,81,Yes,Placed
+S116,Student116,22,Female,IT,7.8,94,82,Yes,Not Placed
+S117,Student117,20,Male,ECE,7.9,95,83,No,Placed
+S118,Student118,21,Female,EEE,8,96,84,Yes,Placed
+S119,Student119,22,Male,MECH,8.1,80,85,Yes,Placed
+S120,Student120,20,Female,CIVIL,8.2,81,86,No,Not Placed
+S121,Student121,21,Male,CSE,8.3,82,87,Yes,Placed
+S122,Student122,22,Female,IT,8.4,83,88,Yes,Placed
+S123,Student123,20,Male,ECE,8.5,84,89,No,Placed
+S124,Student124,21,Female,EEE,8.6,85,90,Yes,Not Placed
+S125,Student125,22,Male,MECH,8.7,86,91,Yes,Placed
+S126,Student126,20,Female,CIVIL,8.8,87,92,No,Placed
+S127,Student127,21,Male,CSE,8.9,88,93,Yes,Placed
+S128,Student128,22,Female,IT,7.4,89,94,Yes,Not Placed
+S129,Student129,20,Male,ECE,7.5,90,95,No,Placed
+S130,Student130,21,Female,EEE,7.6,91,70,Yes,Placed
+S131,Student131,22,Male,MECH,7.7,92,71,Yes,Placed
+S132,Student132,20,Female,CIVIL,7.8,93,72,No,Not Placed
+S133,Student133,21,Male,CSE,7.9,94,73,Yes,Placed
+S134,Student134,22,Female,IT,8,95,74,Yes,Placed
+S135,Student135,20,Male,ECE,8.1,96,75,No,Placed
+S136,Student136,21,Female,EEE,8.2,80,76,Yes,Not Placed
+S137,Student137,22,Male,MECH,8.3,81,77,Yes,Placed
+S138,Student138,20,Female,CIVIL,8.4,82,78,No,Placed
+S139,Student139,21,Male,CSE,8.5,83,79,Yes,Placed
+S140,Student140,22,Female,IT,8.6,84,80,Yes,Not Placed
+S141,Student141,20,Male,ECE,8.7,85,81,No,Placed
+S142,Student142,21,Female,EEE,8.8,86,82,Yes,Placed
+S143,Student143,22,Male,MECH,8.9,87,83,Yes,Placed
+S144,Student144,20,Female,CIVIL,7.4,88,84,No,Not Placed
+S145,Student145,21,Male,CSE,7.5,89,85,Yes,Placed
+S146,Student146,22,Female,IT,7.6,90,86,Yes,Placed
+S147,Student147,20,Male,ECE,7.7,91,87,No,Placed
+S148,Student148,21,Female,EEE,7.8,92,88,Yes,Not Placed
+S149,Student149,22,Male,MECH,7.9,93,89,Yes,Placed
+S150,Student150,20,Female,CIVIL,8,94,90,No,Placed
+S151,Student151,21,Male,CSE,8.1,95,91,Yes,Placed
+S152,Student152,22,Female,IT,8.2,96,92,Yes,Not Placed
+S153,Student153,20,Male,ECE,8.3,80,93,No,Placed
+S154,Student154,21,Female,EEE,8.4,81,94,Yes,Placed
+S155,Student155,22,Male,MECH,8.5,82,95,Yes,Placed
+S156,Student156,20,Female,CIVIL,8.6,83,70,No,Not Placed
+S157,Student157,21,Male,CSE,8.7,84,71,Yes,Placed
+S158,Student158,22,Female,IT,8.8,85,72,Yes,Placed
+S159,Student159,20,Male,ECE,8.9,86,73,No,Placed
+S160,Student160,21,Female,EEE,7.4,87,74,Yes,Not Placed
+S161,Student161,22,Male,MECH,7.5,88,75,Yes,Placed
+S162,Student162,20,Female,CIVIL,7.6,89,76,No,Placed
+S163,Student163,21,Male,CSE,7.7,90,77,Yes,Placed
+S164,Student164,22,Female,IT,7.8,91,78,Yes,Not Placed
+S165,Student165,20,Male,ECE,7.9,92,79,No,Placed
+S166,Student166,21,Female,EEE,8,93,80,Yes,Placed
+S167,Student167,22,Male,MECH,8.1,94,81,Yes,Placed
+S168,Student168,20,Female,CIVIL,8.2,95,82,No,Not Placed
+S169,Student169,21,Male,CSE,8.3,96,83,Yes,Placed
+S170,Student170,22,Female,IT,8.4,80,84,Yes,Placed
+S171,Student171,20,Male,ECE,8.5,81,85,No,Placed
+S172,Student172,21,Female,EEE,8.6,82,86,Yes,Not Placed
+S173,Student173,22,Male,MECH,8.7,83,87,Yes,Placed
+S174,Student174,20,Female,CIVIL,8.8,84,88,No,Placed
+S175,Student175,21,Male,CSE,8.9,85,89,Yes,Placed
+S176,Student176,22,Female,IT,7.4,86,90,Yes,Not Placed
+S177,Student177,20,Male,ECE,7.5,87,91,No,Placed
+S178,Student178,21,Female,EEE,7.6,88,92,Yes,Placed
+S179,Student179,22,Male,MECH,7.7,89,93,Yes,Placed
+S180,Student180,20,Female,CIVIL,7.8,90,94,No,Not Placed
+S181,Student181,21,Male,CSE,7.9,91,95,Yes,Placed
+S182,Student182,22,Female,IT,8,92,70,Yes,Placed
+S183,Student183,20,Male,ECE,8.1,93,71,No,Placed
+S184,Student184,21,Female,EEE,8.2,94,72,Yes,Not Placed
+S185,Student185,22,Male,MECH,8.3,95,73,Yes,Placed
+S186,Student186,20,Female,CIVIL,8.4,96,74,No,Placed
+S187,Student187,21,Male,CSE,8.5,80,75,Yes,Placed
+S188,Student188,22,Female,IT,8.6,81,76,Yes,Not Placed
+S189,Student189,20,Male,ECE,8.7,82,77,No,Placed
+S190,Student190,21,Female,EEE,8.8,83,78,Yes,Placed
+S191,Student191,22,Male,MECH,8.9,84,79,Yes,Placed
+S192,Student192,20,Female,CIVIL,7.4,85,80,No,Not Placed
+S193,Student193,21,Male,CSE,7.5,86,81,Yes,Placed
+S194,Student194,22,Female,IT,7.6,87,82,Yes,Placed
+S195,Student195,20,Male,ECE,7.7,88,83,No,Placed
+S196,Student196,21,Female,EEE,7.8,89,84,Yes,Not Placed
+S197,Student197,22,Male,MECH,7.9,90,85,Yes,Placed
+S198,Student198,20,Female,CIVIL,8,91,86,No,Placed
+S199,Student199,21,Male,CSE,8.1,92,87,Yes,Placed
+S200,Student200,22,Female,IT,8.2,93,88,Yes,Not Placed
+S201,Student201,20,Male,ECE,8.3,94,89,No,Placed
+S202,Student202,21,Female,EEE,8.4,95,90,Yes,Placed
+S203,Student203,22,Male,MECH,8.5,96,91,Yes,Placed
+S204,Student204,20,Female,CIVIL,8.6,80,92,No,Not Placed
+S205,Student205,21,Male,CSE,8.7,81,93,Yes,Placed
+S206,Student206,22,Female,IT,8.8,82,94,Yes,Placed
+S207,Student207,20,Male,ECE,8.9,83,95,No,Placed
+S208,Student208,21,Female,EEE,7.4,84,70,Yes,Not Placed
+S209,Student209,22,Male,MECH,7.5,85,71,Yes,Placed
+S210,Student210,20,Female,CIVIL,7.6,86,72,No,Placed
+S211,Student211,21,Male,CSE,7.7,87,73,Yes,Placed
+S212,Student212,22,Female,IT,7.8,88,74,Yes,Not Placed
+S213,Student213,20,Male,ECE,7.9,89,75,No,Placed
+S214,Student214,21,Female,EEE,8,90,76,Yes,Placed
+S215,Student215,22,Male,MECH,8.1,91,77,Yes,Placed
+S216,Student216,20,Female,CIVIL,8.2,92,78,No,Not Placed
+S217,Student217,21,Male,CSE,8.3,93,79,Yes,Placed
+S218,Student218,22,Female,IT,8.4,94,80,Yes,Placed
+S219,Student219,20,Male,ECE,8.5,95,81,No,Placed
+S220,Student220,21,Female,EEE,8.6,96,82,Yes,Not Placed
+S221,Student221,22,Male,MECH,8.7,80,83,Yes,Placed
+S222,Student222,20,Female,CIVIL,8.8,81,84,No,Placed
+S223,Student223,21,Male,CSE,8.9,82,85,Yes,Placed
+S224,Student224,22,Female,IT,7.4,83,86,Yes,Not Placed
+S225,Student225,20,Male,ECE,7.5,84,87,No,Placed
+S226,Student226,21,Female,EEE,7.6,85,88,Yes,Placed
+S227,Student227,22,Male,MECH,7.7,86,89,Yes,Placed
+S228,Student228,20,Female,CIVIL,7.8,87,90,No,Not Placed
+S229,Student229,21,Male,CSE,7.9,88,91,Yes,Placed
+S230,Student230,22,Female,IT,8,89,92,Yes,Placed
+S231,Student231,20,Male,ECE,8.1,90,93,No,Placed
+S232,Student232,21,Female,EEE,8.2,91,94,Yes,Not Placed
+S233,Student233,22,Male,MECH,8.3,92,95,Yes,Placed
+S234,Student234,20,Female,CIVIL,8.4,93,70,No,Placed
+S235,Student235,21,Male,CSE,8.5,94,71,Yes,Placed
+S236,Student236,22,Female,IT,8.6,95,72,Yes,Not Placed
+S237,Student237,20,Male,ECE,8.7,96,73,No,Placed
+S238,Student238,21,Female,EEE,8.8,80,74,Yes,Placed
+S239,Student239,22,Male,MECH,8.9,81,75,Yes,Placed
+S240,Student240,20,Female,CIVIL,7.4,82,76,No,Not Placed
+S241,Student241,21,Male,CSE,7.5,83,77,Yes,Placed
+S242,Student242,22,Female,IT,7.6,84,78,Yes,Placed
+S243,Student243,20,Male,ECE,7.7,85,79,No,Placed
+S244,Student244,21,Female,EEE,7.8,86,80,Yes,Not Placed
+S245,Student245,22,Male,MECH,7.9,87,81,Yes,Placed
+S246,Student246,20,Female,CIVIL,8,88,82,No,Placed
+S247,Student247,21,Male,CSE,8.1,89,83,Yes,Placed
+S248,Student248,22,Female,IT,8.2,90,84,Yes,Not Placed
+S249,Student249,20,Male,ECE,8.3,91,85,No,Placed
+S250,Student250,21,Female,EEE,8.4,92,86,Yes,Placed
+S251,Student251,22,Male,MECH,8.5,93,87,Yes,Placed
+S252,Student252,20,Female,CIVIL,8.6,94,88,No,Not Placed
+S253,Student253,21,Male,CSE,8.7,95,89,Yes,Placed
+S254,Student254,22,Female,IT,8.8,96,90,Yes,Placed
+S255,Student255,20,Male,ECE,8.9,80,91,No,Placed
+S256,Student256,21,Female,EEE,7.4,81,92,Yes,Not Placed
+S257,Student257,22,Male,MECH,7.5,82,93,Yes,Placed
+S258,Student258,20,Female,CIVIL,7.6,83,94,No,Placed
+S259,Student259,21,Male,CSE,7.7,84,95,Yes,Placed
+S260,Student260,22,Female,IT,7.8,85,70,Yes,Not Placed
+S261,Student261,20,Male,ECE,7.9,86,71,No,Placed
+S262,Student262,21,Female,EEE,8,87,72,Yes,Placed
+S263,Student263,22,Male,MECH,8.1,88,73,Yes,Placed
+S264,Student264,20,Female,CIVIL,8.2,89,74,No,Not Placed
+S265,Student265,21,Male,CSE,8.3,90,75,Yes,Placed
+S266,Student266,22,Female,IT,8.4,91,76,Yes,Placed
+S267,Student267,20,Male,ECE,8.5,92,77,No,Placed
+S268,Student268,21,Female,EEE,8.6,93,78,Yes,Not Placed
+S269,Student269,22,Male,MECH,8.7,94,79,Yes,Placed
+S270,Student270,20,Female,CIVIL,8.8,95,80,No,Placed
+S271,Student271,21,Male,CSE,8.9,96,81,Yes,Placed
+S272,Student272,22,Female,IT,7.4,80,82,Yes,Not Placed
+S273,Student273,20,Male,ECE,7.5,81,83,No,Placed
+S274,Student274,21,Female,EEE,7.6,82,84,Yes,Placed
+S275,Student275,22,Male,MECH,7.7,83,85,Yes,Placed
+S276,Student276,20,Female,CIVIL,7.8,84,86,No,Not Placed
+S277,Student277,21,Male,CSE,7.9,85,87,Yes,Placed
+S278,Student278,22,Female,IT,8,86,88,Yes,Placed
+S279,Student279,20,Male,ECE,8.1,87,89,No,Placed
+S280,Student280,21,Female,EEE,8.2,88,90,Yes,Not Placed
+S281,Student281,22,Male,MECH,8.3,89,91,Yes,Placed
+S282,Student282,20,Female,CIVIL,8.4,90,92,No,Placed
+S283,Student283,21,Male,CSE,8.5,91,93,Yes,Placed
+S284,Student284,22,Female,IT,8.6,92,94,Yes,Not Placed
+S285,Student285,20,Male,ECE,8.7,93,95,No,Placed
+S286,Student286,21,Female,EEE,8.8,94,70,Yes,Placed
+S287,Student287,22,Male,MECH,8.9,95,71,Yes,Placed
+S288,Student288,20,Female,CIVIL,7.4,96,72,No,Not Placed
+S289,Student289,21,Male,CSE,7.5,80,73,Yes,Placed
+S290,Student290,22,Female,IT,7.6,81,74,Yes,Placed
+S291,Student291,20,Male,ECE,7.7,82,75,No,Placed
+S292,Student292,21,Female,EEE,7.8,83,76,Yes,Not Placed
+S293,Student293,22,Male,MECH,7.9,84,77,Yes,Placed
+S294,Student294,20,Female,CIVIL,8,85,78,No,Placed
+S295,Student295,21,Male,CSE,8.1,86,79,Yes,Placed
+S296,Student296,22,Female,IT,8.2,87,80,Yes,Not Placed
+S297,Student297,20,Male,ECE,8.3,88,81,No,Placed
+S298,Student298,21,Female,EEE,8.4,89,82,Yes,Placed
+S299,Student299,22,Male,MECH,8.5,90,83,Yes,Placed
+S300,Student300,20,Female,CIVIL,8.6,91,84,No,Not Placed
